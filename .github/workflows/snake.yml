@@ -1,0 +1,26 @@
+name: Contribution animation
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/snake.yml'
+permissions:
+  contents: write
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Ti1444
+          outputs: |
+            dist/snake.svg?color_snake=%23000000&color_dots=%23eeeeee,%23cccccc,%23999999,%23666666,%23333333
+            dist/snake-dark.svg?color_snake=%23ffffff&color_dots=%23171717,%23333333,%23555555,%23888888,%23bbbbbb
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
