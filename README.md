@@ -9,4 +9,4 @@
 <h3 align="center">Developer &amp; DDNet player</h3>
 <p align="center">I enjoy building websites, creating games and experimenting with new technologies.<br/>Interested in software development, cybersecurity, game design and creative coding.<br/>Always exploring new ideas and working on personal projects.</p>
 
-<p align="center"><img src="https://images.openai.com/static-rsc-4/T0khK8fUVznUzVsBWtObxGCxztd447eIfcXAkkLXAj9kVhTQVj2AkVm_VF4EiyLnWV1rVN6B3_T1BlNSbYtvemRgjzlKTmXMajRrVk7D4WGufo0k9WZLuXOOEu_7oQmaIOUU-wcEzAP7vnLDasJ_QG0exbpJGzGxvPMZRwW68yiKShxbD-V4yDzWCte2oFSZ?purpose=fullsize" width="260" alt="Minions"/></p>
+<p align="center"><a href="https://pngimg.com/image/36312"><img src="https://pngimg.com/uploads/minions/minions_PNG79.png" width="220" alt="Minions — PNGimg"/></a></p>
